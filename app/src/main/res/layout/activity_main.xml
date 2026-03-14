@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/app_name"
+        android:textStyle="bold"
+        android:textSize="24sp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Hàng trên -->
+    <View
+        android:id="@+id/boxTopLeft"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/box1"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toBottomOf="@id/txtTitle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/boxTopRight"
+        app:layout_constraintHorizontalWeight="1"
+        app:layout_constraintHorizontal_chainStyle="packed" />
+
+    <View
+        android:id="@+id/boxTopRight"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/box2"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toBottomOf="@id/txtTitle"
+        app:layout_constraintStart_toEndOf="@id/boxTopLeft"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontalWeight="1" />
+
+    <!-- Ô giữa -->
+    <View
+        android:id="@+id/boxCenter"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/box3"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toBottomOf="@id/boxTopLeft"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontalBias="0.5"
+        app:layout_constraintWidth_percent="0.5" />
+
+    <!-- Hàng dưới -->
+    <View
+        android:id="@+id/boxBottomLeft"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/box4"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toBottomOf="@id/boxCenter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/boxBottomRight"
+        app:layout_constraintHorizontalWeight="1"
+        app:layout_constraintBottom_toTopOf="@id/btnRotateLeft" />
+
+    <View
+        android:id="@+id/boxBottomRight"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:background="@color/box5"
+        app:layout_constraintDimensionRatio="1:1"
+        app:layout_constraintTop_toBottomOf="@id/boxCenter"
+        app:layout_constraintStart_toEndOf="@id/boxBottomLeft"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontalWeight="1"
+        app:layout_constraintBottom_toTopOf="@id/btnRotateLeft" />
+
+    <!-- Các nút -->
+    <Button
+        android:id="@+id/btnRotateLeft"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Xoay trái"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toStartOf="@id/btnRotateRight"
+        app:layout_constraintBottom_toTopOf="@id/btnRandomColors"
+        app:layout_constraintHorizontalWeight="1" />
+
+    <Button
+        android:id="@+id/btnRotateRight"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Xoay phải"
+        app:layout_constraintStart_toEndOf="@id/btnRotateLeft"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/btnRandomColors"
+        app:layout_constraintHorizontalWeight="1" />
+
+    <Button
+        android:id="@+id/btnRandomColors"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Đổi màu"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

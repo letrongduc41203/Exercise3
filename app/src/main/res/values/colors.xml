@@ -1,0 +1,13 @@
+<resources>
+    <color name="box1">#A8E6CF</color>
+    <color name="box2">#FF8ED9</color>
+    <color name="box3">#B3E5FC</color>
+    <color name="box4">#B0BEC5</color>
+    <color name="box5">#FFE0B2</color>
+
+    <color name="purple_500">#6200EE</color>
+    <color name="purple_700">#3700B3</color>
+    <color name="teal_200">#03DAC5</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
